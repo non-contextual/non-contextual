@@ -20,6 +20,6 @@ My pathfinder weighs the cost of a detour against building a bridge. If the bot 
 
 ### PlayerEcho Kit Protocol
 
-The [kit protocol](https://github.com/non-contextual/playerecho-kits-unstablesmp/blob/main/spec/kit-protocol-v1.md) and its examples are public. The main mod isn’t on GitHub yet.
+The [kit protocol](https://github.com/non-contextual/playerecho-protocol/blob/main/kit/spec/kit-protocol-v1.md) and its examples are public. The main mod isn’t on GitHub yet.
 
-This [example kit](https://github.com/non-contextual/playerecho-kits-unstablesmp/blob/main/data/unstablesmp/playerecho/kits/example_variant.json) locks one armor slot and randomizes the rest. You can check your own kit with the [validator](https://github.com/non-contextual/playerecho-kits-unstablesmp/blob/main/tools/validate.py).
+This [example kit](https://github.com/non-contextual/playerecho-protocol/blob/main/kit/examples/data/example/playerecho/kits/example_variant.json) locks one armor slot and randomizes the rest. You can check your own kit with the [validator](https://github.com/non-contextual/playerecho-protocol/blob/main/kit/tools/validate.py).
