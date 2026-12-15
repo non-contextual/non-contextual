@@ -2,7 +2,7 @@
 
 I’m building a Minecraft mod that lets you spar with one bot or lead a whole squad into battle.
 
-![PlayerEcho gameplay showing reinforcements arriving through portals, a close-range duel and a wind charge jump](playerecho.webp)
+![PlayerEcho bots clash on the ground, take to the air and fight around Nether portals](playerecho.webp)
 
 **Minecraft Java 1.21.11 on Fabric**
 
